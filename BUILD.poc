@@ -1,0 +1,11 @@
+cc_binary(
+    name = "poc",
+    srcs = ["poc.cc"],
+    deps = [
+        "//xla:literal",
+        "//xla:shape_util",
+        "//xla:xla_data_proto_cc",
+        "//xla/tsl/platform:status",
+        "//xla:layout_util",
+    ],
+)
